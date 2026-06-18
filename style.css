@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4d6fff, #33c6ff);
+    color: #202024;
+}
+
+.LargestNumberFinder {
+    width: min(520px, calc(100vw - 32px));
+    padding: 32px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+    text-align: center;
+}
+
+.LargestNumberFinder h1 {
+    font-size: 2rem;
+    letter-spacing: -0.03em;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #555a66;
+    margin-bottom: 24px;
+    font-size: 0.98rem;
+}
+
+.input-group {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.number-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid rgba(34, 49, 63, 0.15);
+    border-radius: 14px;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.number-input:focus {
+    outline: none;
+    border-color: #2d7df3;
+    box-shadow: 0 0 0 4px rgba(45, 125, 243, 0.12);
+}
+
+#submitButton {
+    width: 100%;
+    padding: 16px 18px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #2d7df3, #5a94ff);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#resultText {
+    margin-top: 20px;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+#resultText.error {
+    color: #d73a49;
+}
+
+#resultText.success {
+    color: #0b7b4a;
+}

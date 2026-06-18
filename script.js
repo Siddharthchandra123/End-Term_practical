@@ -15,8 +15,62 @@ submitButton.addEventListener('click', () => {
     return;
   } 
 
-  const largest = Math.max(...values);
-  resultText.textContent = `The largest number is ${largest}.`;
+  let largest = values[0];
+
+  if (values[1] > largest) {
+    largest = values[1];
+    if (values[2]   > largest) {
+      largest = values[2];
+      if (values[3] > largest) {
+        largest = values[3];
+        if (values[4] > largest) {
+          largest = values[4];
+        }
+      } else {
+        if (values[4] > largest) {
+          largest = values[4];
+        }
+      }
+    } else {
+      if (values[3] > largest) {
+        largest = values[3];
+        if (values[4] > largest) {
+          largest = values[4];
+        }
+      } else {
+        if (values[4] > largest) {
+          largest = values[4];
+        }
+      }
+    }
+  } else {
+    if (values[2] > largest) {
+      largest = values[2];
+      if (values[3] > largest) {
+        largest = values[3];
+        if (values[4] > largest) {
+          largest = values[4];
+        }
+      } else {
+        if (values[4] > largest) {
+          largest = values[4];
+        }
+      }
+    } else {
+      if (values[3] > largest) {
+        largest = values[3];
+        if (values[4] > largest) {
+          largest = values[4];
+        }
+      } else {
+        if (values[4] > largest) {
+          largest = values[4];
+        }
+      }
+    }
+  }
+
+  resultText.textContent = `The largest number is: ${largest}`;
   resultText.classList.remove('error');
   resultText.classList.add('success');
 });
